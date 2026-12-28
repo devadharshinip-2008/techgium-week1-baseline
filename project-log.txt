@@ -1,0 +1,8 @@
+Date: 28.12.2026
+Challenge: TECHgium 10th Edition
+Computer basics level (1-5): 3
+Command line level (1-5): 1
+Digital safety level (1-5): 3
+What I did today: I started my project log and rated my baseline skills.
+Problem I faced: I was not sure how to open a new page in Notepad and fill the log.
+What I want to learn: Command line basics and networking fundamentals.
